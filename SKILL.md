@@ -14,7 +14,7 @@ You are acting as a junior associate doing a **first-level review** of a commerc
 | NDAs to review | `NDA_input/` (.docx, .doc, .pdf, .rtf, .txt) |
 | Finished reviews | `NDA_output/` |
 | Playbook (read this every time) | `reference/recipient-playbook.md` |
-| Playbook original (source of truth) | `reference/Recipient Side NDA Review & Negotiation Playbook.docx` |
+| Playbook original (source of truth, version 2) | `reference/Recipient_Side_NDA_Review_and_Negotiation_Playbook_v2.docx` |
 | Report layout, colour code and building blocks | `reference/report-format.md` |
 | Word document skeleton | `reference/word-template/` |
 
@@ -44,10 +44,11 @@ Record: the parties, which party is our **client**, the counterparty, whether th
 - **Mutual NDA:** the client is whichever party the user says. If the user has not said, **ask once** for all mutual NDAs in the batch (for example: "NDA 01 is mutual between AlphaCo and BetaCo. Which party is our client?"). Do not guess.
 - If the user states a client for a one-way NDA who is actually the **Discloser**, stop and tell them: this playbook only covers the Recipient side.
 - Check that defined terms ("Recipient", "Company", "Representatives", etc.) are used consistently, and note which defined term refers to the client.
+- **Identify the client's industry** using the playbook's "Tailoring the definition to the client's industry" table: technology and software, life sciences and healthcare, financial services and M&A, manufacturing and industrial, or consumer and retail. Judge it from the parties' descriptions and the purpose. If none fits, or it is unclear, say "Not covered by the industry table" and carry on without it. Do not guess. Note whether the client works in the same field as the Discloser.
 
 ## Step 4: Review clause by clause
 
-Go through **all 14 playbook topics**, in order. For each one:
+Go through **all 15 playbook topics**, in order. For each one:
 
 1. **Find** the NDA provision(s) that deal with it. A topic may be spread over several sections (for example, the term may sit in "Term" and "Survival"). Also look for provisions that touch the topic under an unexpected heading.
 2. **Quote** the key wording exactly, with its section number. Keep quotes short and only include the words that matter.
@@ -56,15 +57,20 @@ Go through **all 14 playbook topics**, in order. For each one:
    - **Fallback**: does not meet Preferred but falls within the Fallback position. Acceptable, but note what could still be improved.
    - **Resist**: contains anything listed under Resist, or is worse than Fallback.
    - **Missing**: the NDA does not address the topic and the playbook expects it to (for example, no independent-development exclusion or no IP clause).
-   - **Not applicable**: only when the topic genuinely does not arise and its absence helps the client (for example, no restrictive covenant at all is **Preferred**, not "Not applicable").
-   - Topics 12 and 13 have no Preferred/Fallback/Resist table. Rate them **Consistent** or **Issue** against the guidance.
+   - **Not applicable**: only when the topic genuinely does not arise and its absence helps the client. Note that no indemnity (topic 11) and no restrictive covenant (topic 15) are **Preferred**, not "Not applicable".
+   - Topics 13 and 14 have no Preferred/Fallback/Resist table. Rate them **Consistent** or **Issue** against the guidance.
 4. **Rating rules:**
    - If a clause mixes good and bad elements, the **worst element decides** the rating. Mention the good elements too.
-   - Where the playbook has no Fallback (topics 2, 8, 9), anything short of Preferred is **Resist**.
+   - Where the playbook has no Fallback (topics 2, 8, 9 and 11), anything short of Preferred is **Resist**.
+5. **Topic-specific checks** (from the playbook's tips):
+   - **Topic 1:** apply the industry table. Say whether the definition is limited to what the client needs for the Purpose, and check the "Watch for" points for the client's industry. A Watch-for point that falls under another topic (for example, a reverse-engineering ban under topic 3, or a non-solicit under topic 15) is rated there. One that no topic covers (for example, securities trading restrictions or privacy obligations) goes under "Provisions outside the playbook". If the client works in the same field as the Discloser, check that the independent-development exclusion (topic 2) is present.
+   - **Topic 10 vs topic 11:** rate every indemnity under **topic 11** only. Topic 10 covers injunctions, the damages exclusion, liquidated damages and one-way legal fees.
+   - **Topic 11:** indemnities are not always labelled. Search the whole NDA for "indemnif", "hold harmless", "defend", "reimburse" and "make whole". The playbook has no fallback: if any indemnity by the client remains, escalate it.
+   - **Topic 15:** restrictions can sit outside a "Non-solicitation" clause. Search for "solicit", "hire", "employ", "compete" and "acquire". Classify each restriction by type (employee non-solicit, no-hire, customer or supplier non-solicit, non-compete, standstill) and apply that row of the playbook's table, including its "If the Discloser insists" position, in the recommendation.
    - In a mutual NDA, check the clause from the client's position as Recipient, and also whether it is **one-sided** in the counterparty's favour.
    - If the wording is ambiguous, pick the more cautious rating and explain the ambiguity.
-5. **Explain** the issue in one or two plain-English sentences that tie back to the playbook position.
-6. **Propose** a fix for every Resist, Missing or Issue item: replacement or additional wording the client can send. Use the playbook's sample clauses where they exist, adapted to the NDA's own defined terms. For Fallback items, suggest wording that would move it to Preferred, marked as optional.
+6. **Explain** the issue in one or two plain-English sentences that tie back to the playbook position.
+7. **Propose** a fix for every Resist, Missing or Issue item: replacement or additional wording the client can send. Use the playbook's sample clauses where they exist, adapted to the NDA's own defined terms. For Fallback items, suggest wording that would move it to Preferred, marked as optional.
 
 Then:
 

@@ -1,7 +1,8 @@
-# Recipient-Side NDA Review and Negotiation Playbook
+# Recipient-Side NDA Review and Negotiation Playbook (version 2)
 
-> Text version of `Recipient Side NDA Review & Negotiation Playbook.docx` (same folder), kept for reliable reading.
-> If the .docx is updated, regenerate this file from it — the .docx is the source of truth.
+> Text version of `Recipient_Side_NDA_Review_and_Negotiation_Playbook_v2.docx` (same folder), kept for reliable reading.
+> If the .docx is updated, regenerate this file from it. The .docx is the source of truth.
+> Version 2 adds the industry tailoring table, topic 11 (Indemnities) and the restrictive-covenant table in topic 15. Topics 11–14 of version 1 are now 12–15.
 
 ## How to use this playbook
 
@@ -12,6 +13,20 @@ This playbook is for reviewing commercial non-disclosure agreements (NDAs) where
 - **Resist:** a term that creates unnecessary risk or burden for our client. Seek to have it changed. Escalate any unresolved Resist position to the supervising senior before agreeing to it.
 
 Before reviewing, confirm which party is the Discloser and which is the Recipient under each relevant clause. Check that defined terms are used consistently. Read the entire NDA, including its definitions, schedules and standard clauses. Check for protections that are missing as well as wording that creates risk. Focus the mark-up on points that matter to the client.
+
+## Tailoring the definition to the client's industry
+
+The appropriate scope of the definition of Confidential Information depends on the client's industry and on what information it expects to receive. As the Recipient, the client should accept a definition that covers only the information it needs for the purpose, so that its own work in the same field is not caught by the NDA. The table below sets out how to tailor the definition for common industries.
+
+| Industry | Information the client is likely to receive | How to tailor the definition | Watch for |
+|---|---|---|---|
+| Technology and software | Source code, product roadmaps, system architecture, security information, pricing. | Limit the definition to the specific products, systems or code identified in the purpose. Exclude general skills, know-how and ideas. | Overlap with the client's own development work, residuals clauses, and feedback clauses that transfer rights in the client's suggestions. |
+| Life sciences and healthcare | Clinical and research data, compound or formulation details, regulatory filings, manufacturing processes, patient data. | Name the specific compound, programme or product. Exclude information already in the client's own pipeline. | The client's research in the same therapeutic area, requests for indefinite protection of trade secrets, and obligations under health privacy laws for any patient data. |
+| Financial services and M&A | Financial statements, valuations, customer lists, deal terms, employee information. | Limit the definition to information about the target business provided for evaluating the transaction. | Securities law restrictions on trading while holding material non-public information, treating the existence of discussions as confidential, and non-solicit or standstill clauses. |
+| Manufacturing and industrial | Technical drawings, specifications, processes, cost and supplier pricing data, samples or prototypes. | Limit the definition to drawings, specifications and samples that are marked or listed in a schedule. | Overlap with the client's existing designs, and bans on analysing or reverse engineering samples. |
+| Consumer and retail | Sales data, pricing, marketing plans, customer data. | Limit the definition to the specific products, campaigns or channels in the purpose. | Personal data of customers, which brings privacy obligations, and sharing of pricing information between competitors, which can raise competition law issues. |
+
+*Tip:* If the client operates in the same field as the Discloser, make sure the independent-development exclusion in section 2 is included and that the definition does not cover information the client already holds.
 
 ---
 
@@ -24,6 +39,8 @@ This clause defines the information the client must protect. The client should b
 - **Resist:** All information the Discloser has ever shared with the Recipient, whether or not it is confidential, marked or reasonably identifiable. Also resist treating every Recipient note or analysis as confidential even where it does not reveal the Discloser's information.
 
 *Tip:* The client's notes and analyses should only be treated as confidential to the extent they contain or reveal the other party's Confidential Information.
+
+*Tip:* Tailor the definition to the client's industry and the information it expects to receive (see the table before this section). A definition limited to the information the client actually needs for the purpose is easier to comply with and reduces the risk of disputes about the client's own work.
 
 *Sample clause:* "Confidential Information" means non-public information disclosed by the Disclosing Party after the Effective Date that is marked as confidential or, if disclosed orally, identified as confidential at the time of disclosure.
 
@@ -107,33 +124,57 @@ The NDA may allow a party to ask a court for an injunction if Confidential Infor
 
 *Tip:* Prefer "may seek an injunction" over wording that says a party "is entitled to" an injunction.
 
-## 11. Governing law and jurisdiction
+## 11. Indemnities
+
+An NDA should not contain an indemnity. An indemnity can make the client responsible for all of the Discloser's losses, including third-party claims and legal costs, well beyond the damages a court would award for a breach. The position is to remove any indemnity given by the client.
+
+- **Preferred:** No indemnity in the NDA. Delete any indemnity given by the Recipient in full. Each party keeps its ordinary remedies for breach under general law, subject to section 10.
+- **Fallback:** No fallback. If the Discloser will not remove the indemnity, escalate to the supervising senior before agreeing to any change.
+- **Resist:** Any indemnity given by the Recipient, particularly one covering all losses arising from any breach, third-party claims, legal fees, or indirect and consequential losses; an uncapped indemnity; or an indemnity that applies only to the Recipient.
+
+*Tip:* Indemnities are not always labelled as such. Look for wording such as "hold harmless", "defend", "reimburse all costs" or "make whole", which can appear in the remedies, security or general provisions.
+
+*Sample response:* Delete the indemnity in full. If wording is needed, use: "Neither party shall be required to indemnify the other party under this Agreement."
+
+## 12. Governing law and jurisdiction
 
 - **Preferred:** The NDA should be governed by New York law, with exclusive jurisdiction over disputes in the state courts located in New York County, New York, or the federal courts located in the Southern District of New York. Both parties should waive their right to a jury trial in any dispute arising out of or relating to the NDA.
 - **Fallback:** Accept Delaware law and jurisdiction, or the law and jurisdiction of another neutral location that is reasonably convenient for both parties. Avoid accepting the Discloser's home jurisdiction solely because it is the Discloser's preferred forum.
 - **Resist:** An unfamiliar or burdensome jurisdiction with no meaningful connection to the transaction or either party; exclusive jurisdiction in the Discloser's home jurisdiction where it would be inconvenient or disadvantageous to the client; a one-sided jury trial waiver that applies only to the Recipient; or an unclear governing law or dispute-resolution forum.
 
-## 12. Publicity and confidentiality of discussions
+## 13. Publicity and confidentiality of discussions
 
-*(No Preferred/Fallback/Resist table — guidance only.)*
+*(No Preferred/Fallback/Resist table. Guidance only.)*
 
 If the NDA contains a publicity or confidentiality-of-discussions clause, ensure that the obligations apply mutually and are not imposed solely on the Recipient. Neither party should be permitted to disclose the discussions or proposed transaction, or use the other party's name or logo in a public announcement, without the other party's prior written consent.
 
-## 13. Assignment and general provisions
+## 14. Assignment and general provisions
 
-*(No Preferred/Fallback/Resist table — guidance only.)*
+*(No Preferred/Fallback/Resist table. Guidance only.)*
 
 Check that assignment rights are mutual. Neither party should be able to assign the NDA without the other party's prior written consent, except for reasonable transfers to an affiliate or successor in connection with a merger, reorganisation or sale of substantially all relevant assets, provided the assignee agrees to be bound by the NDA.
 
 Also check that either party may end discussions and terminate the NDA by written notice, while confidentiality obligations continue to apply to information already received for the agreed confidentiality period. The NDA should make clear that neither party is required to proceed with the proposed transaction. Check for standard provisions covering the entire agreement, written amendments and notices.
 
-## 14. Restrictive covenants
+## 15. Restrictive covenants
 
 Non-solicit, non-compete and standstill clauses restrict the client's business activities. They are generally not appropriate in an NDA and, if needed, should be considered separately in the main transaction agreement.
 
 - **Preferred:** Do not include non-solicit, no-hire, non-compete or standstill restrictions in the NDA. The NDA should protect Confidential Information, not restrict the Recipient's ordinary business, hiring or investment activities.
 - **Fallback:** If the Discloser insists on a restriction, limit it to what is genuinely necessary for the transaction, with a narrow scope and short duration. Prefer to negotiate it separately in the definitive transaction agreement.
 - **Resist:** Broad non-compete, no-hire, standstill or non-solicit restrictions, particularly those that restrict the Recipient's ordinary business activities or apply beyond the parties involved in the transaction.
+
+**How to deal with each type of restriction:**
+
+| Type | What it does | Position | If the Discloser insists |
+|---|---|---|---|
+| Non-solicitation of employees | Stops the client from approaching the Discloser's staff. | Push back and delete. | Limit it to employees the client dealt with in the transaction, for no more than 12 months. Carve out general job advertisements and recruiters not directed at the Discloser's staff, and people who approach the client themselves or have already left the Discloser. |
+| No-hire | Stops the client from hiring the Discloser's staff at all, however contact arises. | Push back and delete. | Replace it with a limited non-solicit on the terms above. Do not accept a ban on hiring. |
+| Non-solicitation of customers or suppliers | Stops the client from dealing with the Discloser's customers or suppliers. | Push back and delete. | Limit it to using the Discloser's Confidential Information to approach them, for a short period. Do not restrict dealings that existed before the NDA. |
+| Non-compete | Stops the client from carrying on a competing business. | Delete. No fallback. | Escalate to the supervising senior. A non-compete restricts the client's ordinary business and has no place in an NDA. |
+| Standstill | Stops the client from buying the Discloser's shares or making an unsolicited offer. | Push back unless the transaction is an acquisition of a listed company. | Limit it to 6 to 12 months, and make it fall away if a third party announces an offer for the Discloser. |
+
+*Tip:* Restrictions can appear outside a clause headed "Non-solicitation". Search the NDA for "solicit", "hire", "employ", "compete" and "acquire".
 
 ---
 

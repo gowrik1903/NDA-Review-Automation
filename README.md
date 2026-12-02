@@ -8,8 +8,8 @@ The automation reviews an NDA for a client who is **receiving** confidential inf
 
 | File | What it is |
 |---|---|
-| `SKILL.md` | **Review skill.** Reads an NDA, rates each of the 14 playbook topics (Preferred / Fallback / Resist / Missing), proposes wording, and produces a colour-coded Word report. |
-| `recipient-playbook.md` | The Recipient-side NDA Review & Negotiation Playbook the review is measured against. |
+| `SKILL.md` | **Review skill.** Reads an NDA, rates each of the 15 playbook topics (Preferred / Fallback / Resist / Missing), proposes wording, and produces a colour-coded Word report. |
+| `recipient-playbook.md` | The Recipient-side NDA Review & Negotiation Playbook (version 2) the review is measured against. Version 2 adds an industry tailoring table, a topic on indemnities and a table for each type of restrictive covenant. |
 | `report-format.md` | Layout and colour code of the review report: red = escalate, amber = middle ground, green = OK. |
 | `nda-redline/` | **Redline skill.** Applies the review's red items to a copy of the NDA as Word tracked changes with margin notes, editing *within* the other side's language rather than replacing clauses. |
 | `CLAUDE.md` | Project notes Claude Code reads automatically: purpose, roadmap and folder layout. |

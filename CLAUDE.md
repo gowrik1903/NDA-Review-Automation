@@ -32,5 +32,5 @@ To mark up a reviewed NDA, ask Claude to "redline NDA 02" (or run `/nda-redline`
 
 ## Notes
 
-- The playbook .docx in the skill folder is the source of truth. If it changes, regenerate `recipient-playbook.md` from it.
+- The playbook .docx in the skill folder is the source of truth. If it changes, regenerate `recipient-playbook.md` from it. Current version: **version 2** (December 2026), with 15 topics, the industry tailoring table, topic 11 (Indemnities) and the restrictive-covenant table. Reports made before December 2026 used version 1 (14 topics, different numbering from topic 11 onwards).
 - Reports are colour-coded, table-based Word documents (red = escalate, amber = middle ground, green = OK). They are built by filling in a Word skeleton and zipping it with built-in macOS tools (`xmllint`, `zip`), so no extra software is needed. Do not use `textutil` to make .docx files: it drops all tables and colours. This Mac has no Python or Node installed; don't depend on them.

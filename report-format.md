@@ -19,23 +19,24 @@ Status cells always have two lines: the bold coloured label (ESCALATE / MIDDLE G
 
 The page is landscape with 13680 twips of usable width. Every table's column widths must add up to 13680.
 
-1. **Title**: `NDA Review: <NDA title> (<Party A> / <Party B>)`, style `Title`. Then a `Subtitle` line: `Recipient-side first-level review against the Recipient-Side NDA Review and Negotiation Playbook · Reviewed <date>`.
+1. **Title**: `NDA Review: <NDA title> (<Party A> / <Party B>)`, style `Title`. Then a `Subtitle` line: `Recipient-side first-level review against the Recipient-Side NDA Review and Negotiation Playbook (version 2) · Reviewed <date>`.
 2. **At a glance**: a 4-column table (widths 4800 / 2960 / 2960 / 2960) with one row:
    - Overall assessment cell: label "OVERALL ASSESSMENT", then the verdict, filled with the matching colour.
    - Red cell: "ESCALATE", then the count of red topics, then "Resist / Missing / Issue".
    - Amber cell: "MIDDLE GROUND", then the count, then "Fallback".
    - Green cell: "OK", then the count, then "Preferred / Consistent".
-   - The three counts must add up to 14.
+   - The three counts must add up to 15.
 
    Below the table, add a `Note` paragraph with the colour key: "Colour key: Red = escalate to supervising senior (Resist, Missing or Issue) · Amber = acceptable middle ground (Fallback) · Green = OK (Preferred or Consistent) · Grey = outside the playbook, flagged only."
 3. **Heading 1 "Deal details"**: a 4-column table (2200 / 4640 / 2200 / 4640), with label cells filled `DEEAF6`. Rows:
    - Our client (Recipient) | Counterparty
    - NDA type | Effective date
    - Purpose / transaction | File reviewed
+   - Client's industry (from the playbook's industry table) | Industry points to watch (the "Watch for" items relevant to this NDA, in one or two lines)
 
-   Give each party's name, entity type, location and defined term.
+   Give each party's name, entity type, location and defined term. Also state the playbook version used, in the Subtitle line (for example "… Playbook (version 2) · Reviewed <date>").
 4. **Heading 1 "Issues for the supervising senior"**: one row per red topic, most important first. Columns (450 / 2200 / 1100 / 1350 / 4580 / 4000): # | Playbook topic | NDA § | Status | What's wrong (one or two sentences) | Recommended action (one sentence; full wording is in the next section). If there are no red topics, write one row saying "No items require escalation."
-5. **Heading 1 "Clause-by-clause review"**: one row for **each** of the 14 playbook topics, in playbook order. Columns (450 / 1800 / 1350 / 3000 / 3080 / 4000):
+5. **Heading 1 "Clause-by-clause review"**: one row for **each** of the 15 playbook topics, in playbook order. Columns (450 / 1800 / 1350 / 3000 / 3080 / 4000):
    - **#**
    - **Playbook topic**: the topic name in bold, then the NDA § on a second line.
    - **Status**: colour-coded.
